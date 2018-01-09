@@ -12,6 +12,15 @@
   <td><a href="https://github.com/ricochet-im/ricochet">Source Code</a></td>
 </tr>
 <tr><td colspan="4">
+  Country of origin:<br>
+  Requires a phone number:<br>
+  Requires an email address:<br>
+  Android app requires Google Play Services:<br>
+  Data is locally encrypted:<br>
+  Perfect forward secrecy:<br>
+  Websites:<br>
+  <hr>
+  <b>Notes:</b><br>
     Works over Tor<br>
     Is this still in active development?- <a href="https://github.com/ricochet-im/ricochet/issues/555">Yes</a><br>
     Creates a <a href="https://www.torproject.org/docs/hidden-services.html.en">hidden Tor service</a> to connect P2P.<br>
