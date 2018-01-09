@@ -11,17 +11,16 @@
 </tr>
 <tr><td colspan="4">
   Country of origin:<br>
-  Requires a phone number:<br>
-  Requires an email address:<br>
-  Android app requires Google Play Services:<br>
+  Requires a phone number: Not applicable<br>
+  Requires an email address:No<br>
+  Android app requires Google Play Services: Not applicable<br>
   Data is locally encrypted:<br>
-  Perfect forward secrecy:<br>
+  Perfect forward secrecy: Yes<br>
   Websites: <a href="https://github.com/ricochet-im/ricochet">Source Code</a><br>
   <hr>
   <b>Notes:</b><br>
-    Works over Tor<br>
+    Works over Tor. Creates a <a href="https://www.torproject.org/docs/hidden-services.html.en">hidden Tor service</a> to connect P2P.<br>
     Is this still in active development?- <a href="https://github.com/ricochet-im/ricochet/issues/555">Yes</a><br>
-    Creates a <a href="https://www.torproject.org/docs/hidden-services.html.en">hidden Tor service</a> to connect P2P.<br>
     <br>
     My verdict: Great option for desktops, mobiles coming soon?<br>
     I love that it is based on Tor hidden services.  I hope that development continues to increase in pace and we see more updates soon.<br>
@@ -35,11 +34,11 @@
 </tr>
 <tr><td colspan="4">
   Country of origin:<br>
-  Requires a phone number:<br>
-  Requires an email address:<br>
-  Android app requires Google Play Services:<br>
+  Requires a phone number: No<br>
+  Requires an email address: No<br>
+  Android app requires Google Play Services: No<br>
   Data is locally encrypted:<br>
-  Perfect forward secrecy:<br>
+  Perfect forward secrecy: Yes<br>
   Websites: <a href="https://github.com/TokTok/c-toxcore">toxcore source</a><br>
   <hr>
   <b>Notes:</b><br>
