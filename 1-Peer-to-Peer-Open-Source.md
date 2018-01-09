@@ -1,15 +1,13 @@
 <table>
   <tr><td colspan="4" style="text-align:center"><H2>P2P Open Source</H2></td></tr>
-  <tr><td><b>Application (notes)</b></td>
+  <tr><td><b>Application</b></td>
   <td><b>Platforms</b></td>
-  <td><b>Communication types</b></td>
-  <td><b>Websites</b></td></tr>
+  <td><b>Communication types</b></td></tr>
 
 <tr>
   <td><img src="images/checkmark.gif"><img src="images/checkmark.gif"><a name="ricochet" href="https://ricochet.im">Ricochet</a></td>
   <td><a href="https://ricochet.im/releases/latest/">Windows, Mac, Linux</a></td>
   <td>Text</td>
-  <td><a href="https://github.com/ricochet-im/ricochet">Source Code</a></td>
 </tr>
 <tr><td colspan="4">
   Country of origin:<br>
@@ -18,7 +16,7 @@
   Android app requires Google Play Services:<br>
   Data is locally encrypted:<br>
   Perfect forward secrecy:<br>
-  Websites:<br>
+  Websites: <a href="https://github.com/ricochet-im/ricochet">Source Code</a><br>
   <hr>
   <b>Notes:</b><br>
     Works over Tor<br>
@@ -34,9 +32,17 @@
   <td><img src="images/checkmark.gif"><img src="images/checkmark.gif"><a name="tox" href="https://tox.chat">Tox</a></td>
   <td><a href="https://tox.chat/download.html">Windows, Mac, Linux, FreeBSD, iOS, Android</a></td>
   <td>Text, voice, video, screen sharing, file sharing</td>
-  <td><a href="https://github.com/TokTok/c-toxcore">toxcore source</a></td>
 </tr>
 <tr><td colspan="4">
+  Country of origin:<br>
+  Requires a phone number:<br>
+  Requires an email address:<br>
+  Android app requires Google Play Services:<br>
+  Data is locally encrypted:<br>
+  Perfect forward secrecy:<br>
+  Websites: <a href="https://github.com/TokTok/c-toxcore">toxcore source</a><br>
+  <hr>
+  <b>Notes:</b><br>
   toxcore was <a href="https://tox.chat/download.html#toktok-c-toxcore">forked</a> to continue development<br>
   Several clients are available and are developed independently of the core.<br>
   <br>
@@ -56,10 +62,17 @@ Tox has a lot of promise, the clients need more polishing but they are available
   <td><img src="images/checkmark.gif"><a name="ringcx" href="https://ring.cx">Ring</a></td>
   <td><a href="https://ring.cx/en/download">Android, Linux, Mac, Windows (soon iOS)</a></td>
   <td>Text, group chat, voice, video</td>
-  <td><a href="https://github.com/savoirfairelinux/">Source Code</a></td>
 </tr>
 <tr><td colspan="4">
-Country of origin: Canada<br>
+  Country of origin: Canada<br>
+  Requires a phone number: No<br>
+  Requires an email address:<br>
+  Android app requires Google Play Services:<br>
+  Data is locally encrypted:<br>
+  Perfect forward secrecy:<br>
+  Websites: <a href="https://github.com/savoirfairelinux/">Source Code</a><br>
+  <hr>
+  <b>Notes:</b><br>
     Pros:<br>
     On F-Droid<br>
     Multiple platforms<br>
@@ -77,9 +90,17 @@ Country of origin: Canada<br>
   <td><img src="images/checkmark.gif"><a href="https://briarproject.org">Briar Project</a></td>
   <td>Android (doesn't need play services) via Google Play, <a href="https://briarproject.org/fdroid.html">F-Droid repo</a> or <a href="https://briarproject.org/apk.html">APK</a></td>
   <td>Text and forums</td>
-  <td><a href="https://code.briarproject.org/akwizgran/briar/tree/master">Source Code</a></td>
 </tr>
 <tr><td colspan="4">
+  Country of origin:<br>
+  Requires a phone number:<br>
+  Requires an email address:<br>
+  Android app requires Google Play Services: No<br>
+  Data is locally encrypted:<br>
+  Perfect forward secrecy:<br>
+  Websites: <a href="https://code.briarproject.org/akwizgran/briar/tree/master">Source Code</a><br>
+  <hr>
+  <b>Notes:</b><br>
     Pros:<br>
     Secure P2P encryption<br>
     On F-Droid<br>
