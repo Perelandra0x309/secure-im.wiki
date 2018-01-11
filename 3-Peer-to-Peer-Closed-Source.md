@@ -34,6 +34,18 @@ The version from the Google Play Store (downloaded via Yalp) did run.
 </td></tr>
 
 <tr>
+  <td><img src="images/checkmark.gif"><img src="images/checkmark.gif"><a name="sid" href="https://sid.co">Sid</a></td>
+  <td>Android, iOS, Windows, Mac, Linux</td>
+  <td>Text, group chat, pictures, audio, files</td>
+  <td><a href="https://sid.co/security-by-design">Security by Design</a></td>
+</tr>
+<tr><td colspan="4">
+Country of origin: Germany<br>
+This is a peer-to-peer application but it is unique in that you can connect multiple devices to the same account and they will sync all data to all devices.  You can also choose to send data only to one specific device, making this a very nice file transfer platform.<br>
+This application is still in beta (as of version 0.9.4, January 2017)
+</td></tr>
+
+<tr>
   <td><img src="images/checkmark.gif"><a href="http://stealthchat.com">StealthChat</a></td>
   <td>Android, iOS</td>
   <td>Text, voice, pictures</td>
