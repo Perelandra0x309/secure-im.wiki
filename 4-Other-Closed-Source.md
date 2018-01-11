@@ -86,6 +86,18 @@ Conversations expire after a set time or can be set to erase once read.
 </td></tr>
 
 <tr>
+  <td><img src="images/checkmark.gif"><a href="https://www.vipole.com">VIPole</a></td>
+  <td><a href="https://www.vipole.com/en/download">Android, iOS, Mac, Windows, Linux</a></td>
+  <td>Text, files, photos, video, location, contacts, audio</td>
+  <td><a href="https://www.vipole.com/en/security/encryption">Encryption</a></td>
+</tr>
+<tr><td colspan="4">
+Country of origin: UK<br>
+This is a very nice multi-device application that will sync your content across all devices.  There are several tiers of features for use by individuals, teams or enterprises.  The individual free tier is very nice, unfortunately it is missing locally encrypted database and sent message editing.  The $5.99/month package adds these features.<br>
+Also included are online saving of notes, passwords, files and a calendar.
+</td></tr>
+
+<tr>
   <td><img src="images/checkmark.gif"><a href="https://hoccer.com">Hoccer</a></td>
   <td><a href="https://hoccer.com/#section-download">Android, iOS</a></td>
   <td>Text, file sharing</td>
