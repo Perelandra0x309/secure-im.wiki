@@ -42,7 +42,7 @@ The version from the Google Play Store (downloaded via Yalp) did run.
 <tr><td colspan="4">
 Country of origin: Germany<br>
 This is a peer-to-peer application but it is unique in that you can connect multiple devices to the same account and they will sync all data to all devices.  You can also choose to send data only to one specific device, making this a very nice file transfer platform.<br>
-This application is still in beta (as of version 0.9.4, January 2017)
+This application is still in beta (as of version 0.9.4, January 2018)
 </td></tr>
 
 <tr>
